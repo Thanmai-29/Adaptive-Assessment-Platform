@@ -8,7 +8,7 @@ const __dirname = dirname(__filename)
 
 export default defineConfig({
   plugins: [react()],
-  base: "/Synaptix2026_InnovX/",
+  base:  "/Adaptive-Assessment-Platform/",
   resolve: {
     alias: {
       "@": resolve(__dirname, "src"),
