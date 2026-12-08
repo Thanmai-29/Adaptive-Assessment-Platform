@@ -2,5 +2,4 @@
 
 ## 🧠 Problem Statement  
 
-Develop an **Adaptive Online Assessment Platform** that dynamically adjusts question difficulty in real time based on student responses and performance patterns.  
-The system should generate a personalized competency profile at the end of the assessment, highlighting strengths, weaknesses, and mastery levels across topics.
+An Adaptive Online Assessment Platform that adjusts question difficulty in real time based on student performance. It provides personalized quizzes, tracks progress, analyzes performance, and generates competency profiles highlighting strengths, weaknesses, and topic-wise mastery levels..
